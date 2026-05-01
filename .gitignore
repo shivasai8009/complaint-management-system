@@ -33,3 +33,9 @@ build/
 .vscode/
 
 application.properties
+application.properties.local
+*.log
+
+### OS Files ###
+.DS_Store
+Thumbs.db

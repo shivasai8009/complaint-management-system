@@ -1,50 +1,81 @@
-\# Complaint Management System
+# 🛡️ Complaint Management System (CMS)
 
+[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.x-brightgreen)](https://spring.io/projects/spring-boot)
+[![MySQL](https://img.shields.io/badge/MySQL-8.0-blue)](https://www.mysql.com/)
+[![Java](https://img.shields.io/badge/Java-17-orange)](https://www.oracle.com/java/)
 
+A modern, secure, and efficient web-based platform designed to streamline the process of raising, tracking, and resolving complaints. Built with a robust Spring Boot backend and a dynamic frontend.
 
-\## 📌 Overview
+---
 
-This is a web-based Complaint Management System developed using Spring Boot. It helps users to raise, track, and manage complaints efficiently.
+## ✨ Key Features
 
+- **🔐 Secure Authentication:** Role-based access control for Customers, Solvers, and Admins.
+- **📝 Complaint Lifecycle:** Easily raise complaints, attach details, and track status in real-time.
+- **🎯 Task Assignment:** Admins can intelligently assign complaints to specialized solvers.
+- **📊 Interactive Dashboard:** Visual overview of complaint statistics and resolution progress.
+- **🚀 Responsive UI:** Optimized for both desktop and mobile experiences.
 
+---
 
-\## 🚀 Features
+## 🛠️ Tech Stack
 
-\- User Registration \& Login
+- **Backend:** Java 17+, Spring Boot, Spring Security, Spring Data JPA
+- **Frontend:** HTML5, CSS3 (Modern Glassmorphism), JavaScript, Bootstrap 5
+- **Database:** MySQL
+- **Build Tool:** Maven
 
-\- Raise Complaint
+---
 
-\- Track Complaint Status
+## 🚀 Getting Started
 
-\- Role-based access (Admin, Solver, Customer)
+### Prerequisites
+- JDK 17 or higher
+- MySQL Server
+- Maven (or use the included wrapper)
 
-\- Admin assigns complaints to solvers
+### Installation & Setup
 
+1. **Clone the Repository:**
+   ```bash
+   git clone https://github.com/shivasai8009/complaint-management-system.git
+   cd complaint-management-system
+   ```
 
+2. **Database Setup:**
+   - Create a database named `complaintmgnt` in your MySQL instance.
 
-\## 🛠 Tech Stack
+3. **Configure Environment:**
+   - Copy the example properties file:
+     ```bash
+     cp src/main/resources/application.properties.example src/main/resources/application.properties
+     ```
+   - Edit `src/main/resources/application.properties` and update your database credentials:
+     ```properties
+     spring.datasource.username=your_username
+     spring.datasource.password=your_password
+     ```
 
-\- Backend: Java, Spring Boot
+4. **Run the Application:**
+   ```bash
+   ./mvnw spring-boot:run
+   ```
+   The app will be available at `http://localhost:8081`.
 
-\- Database: MySQL
+---
 
-\- Frontend: HTML, CSS, Bootstrap, JavaScript
+## 🛡️ Security Note
 
+To protect sensitive information, the `application.properties` file containing database credentials is **ignored by Git**. Always use the `application.properties.example` as a template when setting up the project in a new environment.
 
+---
 
-\## ▶️ How to Run
+## 📸 Screenshots
 
-1\. Clone the repository
+*(Add your screenshots to the `/screenshots` directory to display them here!)*
 
-2\. Configure database in application.properties
+---
 
-3\. Run using:
+## 👨‍💻 Author
 
-&#x20;  mvn spring-boot:run
-
-
-
-\## 👨‍💻 Author
-
-Shivasai
-
+**Shivasai** - [GitHub Profile](https://github.com/shivasai8009)
